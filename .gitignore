@@ -1,0 +1,27 @@
+# Sanal ortam ve Python önbellekleri
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# PyTorch / Matplotlib yerel önbellekleri
+.torch_cache/
+.mpl_cache/
+
+# Büyük ham veri seti dosyaları (download_and_prepare_data.py ile tek komutla indirilir)
+data/flower_photos.tgz
+data/raw/
+data/split/
+
+# GitHub 50MB+ dosya uyarısını aşmamak için 92MB'lık ResNet50 ağırlığı hariç tutulur
+# (Ana model EfficientNet-B0 [17MB] ve MobileNetV3-Large [13MB] repoya dahildir!)
+outputs/models/resnet50_best.pt
+
+# İşletim sistemi ve IDE dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

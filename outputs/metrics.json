@@ -1,0 +1,1490 @@
+{
+  "hardware": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "dataset": {
+    "dataset_name": "Botanical Plant & Flower Species Dataset (Google / TensorFlow Flowers)",
+    "source_url": "https://storage.googleapis.com/download.tensorflow.org/example_images/flower_photos.tgz",
+    "seed": 42,
+    "split_ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "classes": {
+      "daisy": {
+        "train": 443,
+        "val": 94,
+        "test": 96,
+        "total": 633,
+        "tr_name": "Papatya"
+      },
+      "dandelion": {
+        "train": 628,
+        "val": 134,
+        "test": 136,
+        "total": 898,
+        "tr_name": "Karahindiba"
+      },
+      "roses": {
+        "train": 448,
+        "val": 96,
+        "test": 97,
+        "total": 641,
+        "tr_name": "Gül"
+      },
+      "sunflowers": {
+        "train": 489,
+        "val": 104,
+        "test": 106,
+        "total": 699,
+        "tr_name": "Ayçiçeği"
+      },
+      "tulips": {
+        "train": 559,
+        "val": 119,
+        "test": 121,
+        "total": 799,
+        "tr_name": "Lale"
+      }
+    },
+    "totals": {
+      "train": 2567,
+      "val": 547,
+      "test": 556,
+      "all": 3670
+    },
+    "resolutions_sample": [
+      [
+        320,
+        263
+      ],
+      [
+        500,
+        313
+      ],
+      [
+        320,
+        215
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        320,
+        250
+      ],
+      [
+        500,
+        400
+      ],
+      [
+        500,
+        375
+      ],
+      [
+        320,
+        224
+      ],
+      [
+        171,
+        240
+      ],
+      [
+        240,
+        240
+      ],
+      [
+        500,
+        320
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        331
+      ],
+      [
+        500,
+        320
+      ],
+      [
+        320,
+        219
+      ],
+      [
+        500,
+        281
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        240,
+        240
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        159,
+        240
+      ],
+      [
+        159,
+        240
+      ],
+      [
+        500,
+        309
+      ],
+      [
+        500,
+        334
+      ],
+      [
+        500,
+        335
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        193,
+        240
+      ],
+      [
+        500,
+        332
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        320,
+        212
+      ],
+      [
+        240,
+        221
+      ],
+      [
+        207,
+        240
+      ],
+      [
+        240,
+        240
+      ],
+      [
+        500,
+        375
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        240,
+        223
+      ],
+      [
+        500,
+        375
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        240,
+        222
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        221
+      ],
+      [
+        180,
+        240
+      ],
+      [
+        500,
+        375
+      ],
+      [
+        185,
+        240
+      ],
+      [
+        500,
+        375
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        221
+      ],
+      [
+        500,
+        375
+      ],
+      [
+        500,
+        375
+      ],
+      [
+        238,
+        240
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        500,
+        313
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        277
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        159,
+        240
+      ],
+      [
+        500,
+        335
+      ],
+      [
+        159,
+        240
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        180,
+        240
+      ],
+      [
+        500,
+        331
+      ],
+      [
+        500,
+        331
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        281
+      ],
+      [
+        500,
+        335
+      ],
+      [
+        158,
+        240
+      ],
+      [
+        200,
+        240
+      ],
+      [
+        231,
+        240
+      ],
+      [
+        187,
+        240
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        281
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        199,
+        240
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        212,
+        240
+      ],
+      [
+        240,
+        240
+      ],
+      [
+        500,
+        334
+      ],
+      [
+        240,
+        240
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        320,
+        224
+      ],
+      [
+        320,
+        236
+      ],
+      [
+        320,
+        231
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        239,
+        240
+      ],
+      [
+        158,
+        240
+      ],
+      [
+        500,
+        290
+      ],
+      [
+        320,
+        278
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        375
+      ],
+      [
+        500,
+        332
+      ],
+      [
+        500,
+        281
+      ],
+      [
+        180,
+        240
+      ],
+      [
+        180,
+        240
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        281
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        215
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        375
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        442
+      ],
+      [
+        240,
+        240
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        180,
+        240
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        320,
+        265
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        159,
+        240
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        320,
+        256
+      ],
+      [
+        221,
+        240
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        257
+      ],
+      [
+        240,
+        240
+      ],
+      [
+        320,
+        239
+      ],
+      [
+        182,
+        240
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        500,
+        374
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        180,
+        240
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        500,
+        375
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        350,
+        232
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        240,
+        214
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        411
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        180,
+        240
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        500,
+        277
+      ],
+      [
+        320,
+        236
+      ],
+      [
+        500,
+        331
+      ],
+      [
+        192,
+        240
+      ],
+      [
+        320,
+        228
+      ],
+      [
+        500,
+        229
+      ],
+      [
+        500,
+        274
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        500,
+        309
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        500,
+        326
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        500,
+        292
+      ],
+      [
+        500,
+        292
+      ],
+      [
+        240,
+        240
+      ],
+      [
+        240,
+        240
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        176,
+        240
+      ],
+      [
+        227,
+        240
+      ],
+      [
+        500,
+        281
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        238
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        240,
+        230
+      ],
+      [
+        500,
+        322
+      ],
+      [
+        500,
+        281
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        500,
+        333
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        500,
+        291
+      ],
+      [
+        320,
+        213
+      ],
+      [
+        320,
+        233
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        192,
+        240
+      ],
+      [
+        231,
+        240
+      ]
+    ]
+  },
+  "primary_model": {
+    "arch": "efficientnet_b0",
+    "name": "EfficientNet-B0 (ImageNet-1K Transfer Learning)",
+    "stage1_epochs": 5,
+    "stage2_epochs": 10,
+    "best_epoch": 15,
+    "best_val_acc": 93.78,
+    "test_acc": 93.71,
+    "test_loss": 0.218,
+    "test_macro_f1": 93.39,
+    "test_total": 556,
+    "test_correct": 521,
+    "test_wrong": 35,
+    "train_time_sec": 79.7,
+    "inference_ms": 4.89,
+    "model_size_mb": 16.83,
+    "total_params_m": 4.34,
+    "history": {
+      "epoch": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "stage": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "train_loss": [
+        0.7541,
+        0.5786,
+        0.5549,
+        0.5397,
+        0.5226,
+        0.5017,
+        0.406,
+        0.3697,
+        0.3452,
+        0.3348,
+        0.3072,
+        0.3065,
+        0.2936,
+        0.2938,
+        0.3003
+      ],
+      "val_loss": [
+        0.542,
+        0.5059,
+        0.5098,
+        0.5083,
+        0.5023,
+        0.4465,
+        0.4171,
+        0.4091,
+        0.398,
+        0.4052,
+        0.3853,
+        0.3869,
+        0.3804,
+        0.385,
+        0.3767
+      ],
+      "train_acc": [
+        77.25,
+        86.56,
+        86.72,
+        87.3,
+        88.0,
+        89.17,
+        93.84,
+        95.68,
+        96.65,
+        97.27,
+        98.01,
+        98.25,
+        98.99,
+        98.79,
+        98.29
+      ],
+      "val_acc": [
+        88.12,
+        89.03,
+        89.21,
+        89.76,
+        89.21,
+        90.86,
+        93.42,
+        92.5,
+        93.42,
+        93.24,
+        93.24,
+        93.42,
+        93.42,
+        93.42,
+        93.78
+      ],
+      "lr": [
+        0.001,
+        0.0009140576474687263,
+        0.0006890576474687263,
+        0.0004109423525312736,
+        0.00018594235253127368,
+        0.00015,
+        0.00014669631484992286,
+        0.00013710864712030893,
+        0.00012217550452974193,
+        0.00010335864712030895,
+        8.25e-05,
+        6.164135287969105e-05,
+        4.2824495470258065e-05,
+        2.7891352879691052e-05,
+        1.8303685150077136e-05
+      ]
+    },
+    "confusion_matrix": [
+      [
+        94,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        130,
+        0,
+        4,
+        0
+      ],
+      [
+        5,
+        1,
+        79,
+        3,
+        9
+      ],
+      [
+        0,
+        1,
+        0,
+        105,
+        0
+      ],
+      [
+        2,
+        0,
+        5,
+        1,
+        113
+      ]
+    ],
+    "roc_aucs": {
+      "daisy": 0.9982,
+      "dandelion": 0.998,
+      "roses": 0.9882,
+      "sunflowers": 0.9995,
+      "tulips": 0.9849
+    },
+    "per_class": {
+      "daisy": {
+        "tr_name": "Papatya",
+        "precision": 91.26,
+        "recall": 97.92,
+        "f1": 94.47,
+        "support": 96
+      },
+      "dandelion": {
+        "tr_name": "Karahindiba",
+        "precision": 97.74,
+        "recall": 95.59,
+        "f1": 96.65,
+        "support": 136
+      },
+      "roses": {
+        "tr_name": "Gül",
+        "precision": 94.05,
+        "recall": 81.44,
+        "f1": 87.29,
+        "support": 97
+      },
+      "sunflowers": {
+        "tr_name": "Ayçiçeği",
+        "precision": 92.92,
+        "recall": 99.06,
+        "f1": 95.89,
+        "support": 106
+      },
+      "tulips": {
+        "tr_name": "Lale",
+        "precision": 91.87,
+        "recall": 93.39,
+        "f1": 92.62,
+        "support": 121
+      }
+    }
+  },
+  "comparison": [
+    {
+      "arch": "efficientnet_b0",
+      "display_name": "EfficientNet-B0\n(Ana Model)",
+      "test_acc": 93.71,
+      "test_macro_f1": 93.39,
+      "best_val_acc": 93.78,
+      "best_epoch": 15,
+      "train_time_sec": 79.7,
+      "inference_ms": 4.89,
+      "model_size_mb": 16.83,
+      "total_params_m": 4.34
+    },
+    {
+      "arch": "mobilenet_v3_large",
+      "display_name": "MobileNetV3-Large",
+      "test_acc": 93.53,
+      "test_macro_f1": 93.42,
+      "best_val_acc": 94.15,
+      "best_epoch": 9,
+      "train_time_sec": 49.0,
+      "inference_ms": 4.18,
+      "model_size_mb": 12.48,
+      "total_params_m": 3.22
+    },
+    {
+      "arch": "resnet50",
+      "display_name": "ResNet50",
+      "test_acc": 96.22,
+      "test_macro_f1": 96.09,
+      "best_val_acc": 95.25,
+      "best_epoch": 10,
+      "train_time_sec": 77.6,
+      "inference_ms": 4.05,
+      "model_size_mb": 91.99,
+      "total_params_m": 24.03
+    }
+  ],
+  "sample_predictions": [
+    {
+      "id": "ornek_01_dogru",
+      "source_filename": "9054268881_19792c5203_n.jpg",
+      "rel_path": "data/split/test/daisy/9054268881_19792c5203_n.jpg",
+      "orig_sample_path": "outputs/samples/ornek_01_dogru_orig.jpg",
+      "gradcam_sample_path": "outputs/samples/ornek_01_dogru_gradcam.jpg",
+      "true_key": "daisy",
+      "true_tr": "Papatya",
+      "pred_key": "daisy",
+      "pred_tr": "Papatya",
+      "confidence": 99.36,
+      "true_class_prob": 99.36,
+      "is_correct": true,
+      "top3": [
+        {
+          "class_key": "daisy",
+          "tr_name": "Papatya",
+          "prob": 99.36
+        },
+        {
+          "class_key": "sunflowers",
+          "tr_name": "Ayçiçeği",
+          "prob": 0.28
+        },
+        {
+          "class_key": "dandelion",
+          "tr_name": "Karahindiba",
+          "prob": 0.2
+        }
+      ]
+    },
+    {
+      "id": "ornek_02_dogru",
+      "source_filename": "14021281124_89cc388eac_n.jpg",
+      "rel_path": "data/split/test/dandelion/14021281124_89cc388eac_n.jpg",
+      "orig_sample_path": "outputs/samples/ornek_02_dogru_orig.jpg",
+      "gradcam_sample_path": "outputs/samples/ornek_02_dogru_gradcam.jpg",
+      "true_key": "dandelion",
+      "true_tr": "Karahindiba",
+      "pred_key": "dandelion",
+      "pred_tr": "Karahindiba",
+      "confidence": 99.36,
+      "true_class_prob": 99.36,
+      "is_correct": true,
+      "top3": [
+        {
+          "class_key": "dandelion",
+          "tr_name": "Karahindiba",
+          "prob": 99.36
+        },
+        {
+          "class_key": "daisy",
+          "tr_name": "Papatya",
+          "prob": 0.22
+        },
+        {
+          "class_key": "roses",
+          "tr_name": "Gül",
+          "prob": 0.16
+        }
+      ]
+    },
+    {
+      "id": "ornek_03_dogru",
+      "source_filename": "2675221506_5286c0595f.jpg",
+      "rel_path": "data/split/test/roses/2675221506_5286c0595f.jpg",
+      "orig_sample_path": "outputs/samples/ornek_03_dogru_orig.jpg",
+      "gradcam_sample_path": "outputs/samples/ornek_03_dogru_gradcam.jpg",
+      "true_key": "roses",
+      "true_tr": "Gül",
+      "pred_key": "roses",
+      "pred_tr": "Gül",
+      "confidence": 99.1,
+      "true_class_prob": 99.1,
+      "is_correct": true,
+      "top3": [
+        {
+          "class_key": "roses",
+          "tr_name": "Gül",
+          "prob": 99.1
+        },
+        {
+          "class_key": "sunflowers",
+          "tr_name": "Ayçiçeği",
+          "prob": 0.47
+        },
+        {
+          "class_key": "tulips",
+          "tr_name": "Lale",
+          "prob": 0.18
+        }
+      ]
+    },
+    {
+      "id": "ornek_04_dogru",
+      "source_filename": "2949654221_909b0c86a1_n.jpg",
+      "rel_path": "data/split/test/sunflowers/2949654221_909b0c86a1_n.jpg",
+      "orig_sample_path": "outputs/samples/ornek_04_dogru_orig.jpg",
+      "gradcam_sample_path": "outputs/samples/ornek_04_dogru_gradcam.jpg",
+      "true_key": "sunflowers",
+      "true_tr": "Ayçiçeği",
+      "pred_key": "sunflowers",
+      "pred_tr": "Ayçiçeği",
+      "confidence": 99.72,
+      "true_class_prob": 99.72,
+      "is_correct": true,
+      "top3": [
+        {
+          "class_key": "sunflowers",
+          "tr_name": "Ayçiçeği",
+          "prob": 99.72
+        },
+        {
+          "class_key": "roses",
+          "tr_name": "Gül",
+          "prob": 0.09
+        },
+        {
+          "class_key": "tulips",
+          "tr_name": "Lale",
+          "prob": 0.09
+        }
+      ]
+    },
+    {
+      "id": "ornek_05_dogru",
+      "source_filename": "7166644048_b00a14f01b.jpg",
+      "rel_path": "data/split/test/tulips/7166644048_b00a14f01b.jpg",
+      "orig_sample_path": "outputs/samples/ornek_05_dogru_orig.jpg",
+      "gradcam_sample_path": "outputs/samples/ornek_05_dogru_gradcam.jpg",
+      "true_key": "tulips",
+      "true_tr": "Lale",
+      "pred_key": "tulips",
+      "pred_tr": "Lale",
+      "confidence": 99.38,
+      "true_class_prob": 99.38,
+      "is_correct": true,
+      "top3": [
+        {
+          "class_key": "tulips",
+          "tr_name": "Lale",
+          "prob": 99.38
+        },
+        {
+          "class_key": "dandelion",
+          "tr_name": "Karahindiba",
+          "prob": 0.28
+        },
+        {
+          "class_key": "daisy",
+          "tr_name": "Papatya",
+          "prob": 0.13
+        }
+      ]
+    },
+    {
+      "id": "ornek_06_yanlis",
+      "source_filename": "2813658587_337eeef124_n.jpg",
+      "rel_path": "data/split/test/tulips/2813658587_337eeef124_n.jpg",
+      "orig_sample_path": "outputs/samples/ornek_06_yanlis_orig.jpg",
+      "gradcam_sample_path": "outputs/samples/ornek_06_yanlis_gradcam.jpg",
+      "true_key": "tulips",
+      "true_tr": "Lale",
+      "pred_key": "roses",
+      "pred_tr": "Gül",
+      "confidence": 98.44,
+      "true_class_prob": 1.08,
+      "is_correct": false,
+      "top3": [
+        {
+          "class_key": "roses",
+          "tr_name": "Gül",
+          "prob": 98.44
+        },
+        {
+          "class_key": "tulips",
+          "tr_name": "Lale",
+          "prob": 1.08
+        },
+        {
+          "class_key": "daisy",
+          "tr_name": "Papatya",
+          "prob": 0.36
+        }
+      ]
+    },
+    {
+      "id": "ornek_07_yanlis",
+      "source_filename": "17040847367_b54d05bf52.jpg",
+      "rel_path": "data/split/test/roses/17040847367_b54d05bf52.jpg",
+      "orig_sample_path": "outputs/samples/ornek_07_yanlis_orig.jpg",
+      "gradcam_sample_path": "outputs/samples/ornek_07_yanlis_gradcam.jpg",
+      "true_key": "roses",
+      "true_tr": "Gül",
+      "pred_key": "tulips",
+      "pred_tr": "Lale",
+      "confidence": 92.34,
+      "true_class_prob": 5.74,
+      "is_correct": false,
+      "top3": [
+        {
+          "class_key": "tulips",
+          "tr_name": "Lale",
+          "prob": 92.34
+        },
+        {
+          "class_key": "roses",
+          "tr_name": "Gül",
+          "prob": 5.74
+        },
+        {
+          "class_key": "dandelion",
+          "tr_name": "Karahindiba",
+          "prob": 1.04
+        }
+      ]
+    },
+    {
+      "id": "ornek_08_yanlis",
+      "source_filename": "5212885371_fe27c406a2_n.jpg",
+      "rel_path": "data/split/test/roses/5212885371_fe27c406a2_n.jpg",
+      "orig_sample_path": "outputs/samples/ornek_08_yanlis_orig.jpg",
+      "gradcam_sample_path": "outputs/samples/ornek_08_yanlis_gradcam.jpg",
+      "true_key": "roses",
+      "true_tr": "Gül",
+      "pred_key": "sunflowers",
+      "pred_tr": "Ayçiçeği",
+      "confidence": 89.16,
+      "true_class_prob": 1.73,
+      "is_correct": false,
+      "top3": [
+        {
+          "class_key": "sunflowers",
+          "tr_name": "Ayçiçeği",
+          "prob": 89.16
+        },
+        {
+          "class_key": "tulips",
+          "tr_name": "Lale",
+          "prob": 7.95
+        },
+        {
+          "class_key": "roses",
+          "tr_name": "Gül",
+          "prob": 1.73
+        }
+      ]
+    },
+    {
+      "id": "ornek_09_dogru",
+      "source_filename": "12891819633_e4c82b51e8.jpg",
+      "rel_path": "data/split/test/daisy/12891819633_e4c82b51e8.jpg",
+      "orig_sample_path": "outputs/samples/ornek_09_dogru_orig.jpg",
+      "gradcam_sample_path": "outputs/samples/ornek_09_dogru_gradcam.jpg",
+      "true_key": "daisy",
+      "true_tr": "Papatya",
+      "pred_key": "daisy",
+      "pred_tr": "Papatya",
+      "confidence": 96.46,
+      "true_class_prob": 96.46,
+      "is_correct": true,
+      "top3": [
+        {
+          "class_key": "daisy",
+          "tr_name": "Papatya",
+          "prob": 96.46
+        },
+        {
+          "class_key": "tulips",
+          "tr_name": "Lale",
+          "prob": 1.32
+        },
+        {
+          "class_key": "sunflowers",
+          "tr_name": "Ayçiçeği",
+          "prob": 1.07
+        }
+      ]
+    },
+    {
+      "id": "ornek_10_dogru",
+      "source_filename": "12094442595_297494dba4_m.jpg",
+      "rel_path": "data/split/test/dandelion/12094442595_297494dba4_m.jpg",
+      "orig_sample_path": "outputs/samples/ornek_10_dogru_orig.jpg",
+      "gradcam_sample_path": "outputs/samples/ornek_10_dogru_gradcam.jpg",
+      "true_key": "dandelion",
+      "true_tr": "Karahindiba",
+      "pred_key": "dandelion",
+      "pred_tr": "Karahindiba",
+      "confidence": 90.49,
+      "true_class_prob": 90.49,
+      "is_correct": true,
+      "top3": [
+        {
+          "class_key": "dandelion",
+          "tr_name": "Karahindiba",
+          "prob": 90.49
+        },
+        {
+          "class_key": "daisy",
+          "tr_name": "Papatya",
+          "prob": 7.44
+        },
+        {
+          "class_key": "tulips",
+          "tr_name": "Lale",
+          "prob": 1.36
+        }
+      ]
+    },
+    {
+      "id": "ornek_11_dogru",
+      "source_filename": "14154164774_3b39d36778.jpg",
+      "rel_path": "data/split/test/roses/14154164774_3b39d36778.jpg",
+      "orig_sample_path": "outputs/samples/ornek_11_dogru_orig.jpg",
+      "gradcam_sample_path": "outputs/samples/ornek_11_dogru_gradcam.jpg",
+      "true_key": "roses",
+      "true_tr": "Gül",
+      "pred_key": "roses",
+      "pred_tr": "Gül",
+      "confidence": 98.57,
+      "true_class_prob": 98.57,
+      "is_correct": true,
+      "top3": [
+        {
+          "class_key": "roses",
+          "tr_name": "Gül",
+          "prob": 98.57
+        },
+        {
+          "class_key": "tulips",
+          "tr_name": "Lale",
+          "prob": 0.57
+        },
+        {
+          "class_key": "sunflowers",
+          "tr_name": "Ayçiçeği",
+          "prob": 0.52
+        }
+      ]
+    },
+    {
+      "id": "ornek_12_yanlis",
+      "source_filename": "15859434664_67bf3ef29f.jpg",
+      "rel_path": "data/split/test/roses/15859434664_67bf3ef29f.jpg",
+      "orig_sample_path": "outputs/samples/ornek_12_yanlis_orig.jpg",
+      "gradcam_sample_path": "outputs/samples/ornek_12_yanlis_gradcam.jpg",
+      "true_key": "roses",
+      "true_tr": "Gül",
+      "pred_key": "daisy",
+      "pred_tr": "Papatya",
+      "confidence": 87.06,
+      "true_class_prob": 3.2,
+      "is_correct": false,
+      "top3": [
+        {
+          "class_key": "daisy",
+          "tr_name": "Papatya",
+          "prob": 87.06
+        },
+        {
+          "class_key": "sunflowers",
+          "tr_name": "Ayçiçeği",
+          "prob": 5.34
+        },
+        {
+          "class_key": "tulips",
+          "tr_name": "Lale",
+          "prob": 4.09
+        }
+      ]
+    }
+  ]
+}
